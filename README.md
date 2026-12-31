@@ -15,6 +15,8 @@ and building tools that solve real-world problems.
 
 ## 🚀 Projects
 
+- [LabKit](https://github.com/Kind3rok/LabKit) — Browser-based DOCX formatting checker with automatic corrections and custom presets. [Live Demo](https://kind3rok.github.io/LabKit/)
+
 - [TaskHero](https://github.com/Kind3rok/TaskHero) — Gamified habit tracker with RPG rewards, achievements and weekly analytics.
 
 ## 📚 Currently Learning
