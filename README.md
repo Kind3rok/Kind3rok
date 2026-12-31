@@ -15,7 +15,7 @@ and building tools that solve real-world problems.
 
 ## 🚀 Projects
 
-- [Gamified To-Do List](https://github.com/Kind3rok/it_todolist-with-gamification) — Task management application with gamification elements.
+- [TaskHero](https://github.com/Kind3rok/TaskHero) — Gamified habit tracker with RPG rewards, achievements and weekly analytics.
 
 ## 📚 Currently Learning
 
